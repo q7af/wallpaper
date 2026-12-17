@@ -1,0 +1,11 @@
+[package]
+name = "wallpaper-selector"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+gtk = { version = "0.15", features = ["v3_24"] }
+gdk = "0.15"
+gdk-pixbuf = "0.15"
+glib = "0.15"
+async-channel = "1.8"
